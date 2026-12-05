@@ -12,3 +12,5 @@ xcuserdata/
 keystore.properties
 *.jks
 *.keystore
+iosApp.xcodeproj/
+iosApp/Info.plist
