@@ -1,0 +1,14 @@
+*.iml
+.gradle/
+build/
+local.properties
+.idea/
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+xcuserdata/
+# rahasia penandatanganan — jangan pernah di-commit
+keystore.properties
+*.jks
+*.keystore

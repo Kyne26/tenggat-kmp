@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "options": {
+    "env": {
+      "JAVA_HOME": "C:\\Program Files\\Android\\Android Studio\\jbr",
+      "ANDROID_HOME": "${env:LOCALAPPDATA}\\Android\\Sdk"
+    }
+  },
+  "tasks": [
+    {
+      "label": "Run di emulator",
+      "type": "shell",
+      "command": ".\\gradlew.bat :composeApp:installDebug; if ($?) { & \"$env:LOCALAPPDATA\\Android\\Sdk\\platform-tools\\adb.exe\" shell am start -n id.tenggat.app/.MainActivity }",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run cepat (versi rilis, lebih ngebut)",
+      "type": "shell",
+      "command": ".\\gradlew.bat :composeApp:installFast; if ($?) { & \"$env:LOCALAPPDATA\\Android\\Sdk\\platform-tools\\adb.exe\" shell am start -n id.tenggat.app/.MainActivity }",
+      "problemMatcher": []
+    },
+    {
+      "label": "Cek emulator terhubung",
+      "type": "shell",
+      "command": "& \"$env:LOCALAPPDATA\\Android\\Sdk\\platform-tools\\adb.exe\" devices",
+      "problemMatcher": []
+    }
+  ]
+}
