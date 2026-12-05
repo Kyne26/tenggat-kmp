@@ -33,12 +33,13 @@ kotlin {
             implementation(libs.androidx.core.ktx)
         }
         commonMain.dependencies {
-            implementation(compose.runtime)
-            implementation(compose.foundation)
-            implementation(compose.material3)
-            implementation(compose.ui)
-            implementation(libs.kotlinx.serialization.json)
-            implementation(libs.multiplatform.settings.no.arg)
+        implementation(compose.runtime)
+        implementation(compose.foundation)
+        implementation(compose.material3)
+        implementation(compose.materialIconsExtended)   // <- tambah ini
+        implementation(compose.ui)
+        implementation(libs.kotlinx.serialization.json)
+        implementation(libs.multiplatform.settings.no.arg)
         }
     }
 }
